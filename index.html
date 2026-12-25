@@ -162,7 +162,7 @@
         <div class="ai-grid">
           <article class="practice">
             <h3>One rulebook for every agent</h3>
-            <p>Every agent works from the same AGENTS.md, which covers commands, architecture, code style, testing and git safety. The rules are strict. No <code>any</code>, prefer deleting code over adding it, never bypass hooks and never push to main without approval. Agents don&#39;t copy patterns from legacy code, and before they change it they add tests that pin down how it behaves today.</p>
+            <p>Every agent works from the same AGENTS.md, which covers commands, architecture, code style, testing and git safety. The rules are strict, and they cover typing, keeping the code small and how changes reach the main branch. Agents don&#39;t copy patterns from legacy code, and before they change it they add tests that pin down how it behaves today.</p>
             <p class="meta">AGENTS.md · Decision records · Characterization tests</p>
           </article>
           <article class="practice">
@@ -172,23 +172,23 @@
           </article>
           <article class="practice">
             <h3>I define the behavior</h3>
-            <p>For anything new, the agent proposes one to five acceptance examples and waits for me to confirm them. Then it writes a failing test, and only then the implementation. Every test has to protect a named business scenario, so tests that only check rendering aren&#39;t allowed. It&#39;s still TDD, the agent just does the typing.</p>
+            <p>For anything new, the agent proposes a few acceptance examples and waits for me to confirm them. Then it writes a failing test, and only then the implementation. Every test has to protect a real business scenario. It&#39;s still TDD, the agent just does the typing.</p>
             <p class="meta">Acceptance examples · Test first</p>
           </article>
           <article class="practice">
             <h3>Checks that run themselves</h3>
-            <p>Every commit runs formatting, linting, related tests, test-quality rules, translation and type checks. Every push runs the build, full type checks, architecture rules and the full test suite. Pull requests also go through SonarCloud and dead-code and duplication checks. Deslop guards module boundaries across the whole import graph. Old violations are baselined, so only new ones get blocked.</p>
-            <p class="meta">Commit · Push · PR · Deslop</p>
+            <p>Every commit, push and pull request goes through automated checks for formatting, linting, types, tests and architecture rules. Pull requests also go through SonarCloud and checks for dead code and duplication, so problems get caught before anyone has to review them.</p>
+            <p class="meta">Commit · Push · PR</p>
           </article>
           <article class="practice">
             <h3>AI review that keeps changes small</h3>
-            <p>An AI reviewer comments on every non-draft PR using our own rules and looks for real defects rather than style. It only advises and never blocks a merge. If a PR goes over 1,000 changed lines or 25 files, it asks for a split, which keeps every change reviewable.</p>
+            <p>An AI reviewer comments on every PR using our own rules and looks for real defects rather than style. It only advises and never blocks a merge. When a PR gets too big, it asks for a split, which keeps every change reviewable.</p>
             <p class="meta">AI review · Small PRs</p>
           </article>
           <article class="practice">
             <h3>Fast feedback loops</h3>
-            <p>I keep every loop short so the agent and I find out early when something is wrong, instead of at review time. Commits only run the tests related to the change, and the product agent runs repeatable evals before and after every change to its prompts, tools or skills.</p>
-            <p class="meta">Related tests · Evals</p>
+            <p>I keep every loop short so the agent and I find out early when something is wrong, instead of at review time. The product agent runs repeatable evals before and after every change to its prompts, tools or skills.</p>
+            <p class="meta">Short loops · Evals</p>
           </article>
         </div>
         <div class="ai-split">
