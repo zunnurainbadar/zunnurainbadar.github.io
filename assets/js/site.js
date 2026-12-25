@@ -129,7 +129,13 @@ Object.entries(skills).forEach(([cat, { items }], i) => {
 });
 
 // --- contact form (emailjs) ---
-emailjs.init({ publicKey: "RnKgl-QWNJm7SIicv" });
+// same EmailJS service and contact template as eclipticlink.com
+// template variables: {{from_name}}, {{from_email}}, {{message}}
+const EMAILJS_PUBLIC_KEY = "XVtXQiGCa0KNZDRZ-";
+const EMAILJS_SERVICE_ID = "service_wha4ysx";
+const EMAILJS_TEMPLATE_ID = "template_v1yj75d";
+
+emailjs.init({ publicKey: EMAILJS_PUBLIC_KEY });
 const form = document.getElementById("contact-form");
 const status = document.getElementById("form-status");
 
@@ -138,7 +144,12 @@ form.addEventListener("submit", (e) => {
   const btn = form.querySelector("button");
   btn.disabled = true;
   status.textContent = "Sending...";
-  emailjs.sendForm("service_2uxbbvq", "template_u2we6la", form).then(
+  const params = {
+    from_name: form.full_name.value.trim(),
+    from_email: form.email.value.trim(),
+    message: "[Sent from zunnurainbadar.github.io]\n\n" + form.message.value.trim(),
+  };
+  emailjs.send(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, params).then(
     () => {
       form.reset();
       status.textContent = "Thanks, I'll get back to you soon.";
