@@ -162,7 +162,7 @@
         <div class="ai-grid">
           <article class="practice">
             <h3>One rulebook for every agent</h3>
-            <p>Every agent works from the same AGENTS.md: commands, architecture, code style, testing and git safety. The rules are strict: no <code>any</code>, prefer deleting code to adding it, never bypass hooks, never push to main without approval. Legacy code isn&#39;t treated as a design reference; before an agent changes it, it adds tests that pin down how it behaves today. Around 200 decision records explain why the system is built the way it is.</p>
+            <p>Every agent works from the same AGENTS.md: commands, architecture, code style, testing and git safety. The rules are strict: no <code>any</code>, prefer deleting code to adding it, never bypass hooks, never push to main without approval. Legacy code isn&#39;t treated as a design reference; before an agent changes it, it adds tests that pin down how it behaves today.</p>
             <p class="meta">AGENTS.md · Decision records · Characterization tests</p>
           </article>
           <article class="practice">
@@ -177,7 +177,7 @@
           </article>
           <article class="practice">
             <h3>Checks that run themselves</h3>
-            <p>On commit: formatting, linting, related tests, test-quality rules, translation and type checks. On push: builds, full type checks, architecture rules, the full suite and a 500 ms budget for changed unit tests. On the PR: SonarCloud plus dead-code and duplication checks. Deslop guards module boundaries across the whole import graph, with legacy violations baselined so only new ones are blocked.</p>
+            <p>On commit: formatting, linting, related tests, test-quality rules, translation and type checks. On push: builds, full type checks, architecture rules and the full suite. On the PR: SonarCloud plus dead-code and duplication checks. Deslop guards module boundaries across the whole import graph, with legacy violations baselined so only new ones are blocked.</p>
             <p class="meta">Commit · Push · PR · Deslop</p>
           </article>
           <article class="practice">
@@ -187,8 +187,8 @@
           </article>
           <article class="practice">
             <h3>Fast feedback loops</h3>
-            <p>Every loop is kept short, so the agent and I find out quickly when something is wrong, not at review time. Commits run only the tests related to the change, changed unit tests have a 500 ms budget, and Turborepo caching skips anything that hasn&#39;t changed, locally and in CI. A <code>/preview</code> comment on a PR spins up a live environment, and the product agent runs repeatable evals before and after every change to its prompts, tools or skills.</p>
-            <p class="meta">Related tests · 500 ms budget · Turborepo cache · /preview · Evals</p>
+            <p>Every loop is kept short, so the agent and I find out quickly when something is wrong, not at review time. Commits run only the tests related to the change, and the product agent runs repeatable evals before and after every change to its prompts, tools or skills.</p>
+            <p class="meta">Related tests · Evals</p>
           </article>
         </div>
         <div class="ai-split">
