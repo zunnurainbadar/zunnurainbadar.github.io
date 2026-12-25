@@ -56,9 +56,10 @@ const skills = {
 const tabsEl = document.getElementById("skill-tabs");
 const panelEl = document.getElementById("skill-panel");
 
+// every icon sits in the same fixed box, logo or text symbol
 function glyph(name, sym) {
   const g = document.createElement("span");
-  g.className = "glyph";
+  g.className = "ico";
   g.textContent = sym || name.replace(/[^A-Za-z ]/g, "").split(" ").map((w) => w[0]).join("").slice(0, 2);
   return g;
 }
@@ -77,12 +78,15 @@ function showSkills(cat) {
     const t = document.createElement("div");
     t.className = "tile";
     if (slug) {
+      const box = document.createElement("span");
+      box.className = "ico";
       const img = document.createElement("img");
       img.src = `https://cdn.simpleicons.org/${slug}/74c4a8`;
       img.alt = "";
       img.loading = "lazy";
-      img.onerror = () => img.replaceWith(glyph(name, sym));
-      t.appendChild(img);
+      img.onerror = () => box.replaceWith(glyph(name, sym));
+      box.appendChild(img);
+      t.appendChild(box);
     } else {
       t.appendChild(glyph(name, sym));
     }

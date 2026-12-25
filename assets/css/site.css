@@ -183,16 +183,17 @@ h3 { margin: 0; }
   transition: border-color .15s, transform .15s;
 }
 .tile:hover { border-color: #36403c; transform: translateY(-2px); }
-.tile img { width: 34px; height: 34px; }
-.tile .glyph {
+.tile .ico {
   display: grid; place-items: center;
-  min-width: 34px; height: 34px;
-  padding: 0 7px;
-  border-radius: 8px;
+  width: 48px; height: 48px;
+  flex: none;
+  border-radius: 10px;
   background: #1d2422;
   color: var(--accent);
-  font: 500 15px var(--mono);
+  font: 500 13px/1 var(--mono);
+  overflow: hidden;
 }
+.tile .ico img { width: 26px; height: 26px; object-fit: contain; }
 
 /* backend flow */
 .flow-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 56px; align-items: center; }
