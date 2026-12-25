@@ -87,10 +87,18 @@ h3 { margin: 0; }
 .hero-in { display: grid; grid-template-columns: 1.15fr .85fr; gap: 64px; align-items: center; }
 .eyebrow { font: 500 13px var(--mono); color: var(--muted); margin: 0 0 22px; }
 .hero h1 { font-size: clamp(54px, 8vw, 104px); line-height: .95; letter-spacing: -.035em; margin: 0; font-weight: 700; }
-.hero-serif { font: 400 clamp(28px, 3.4vw, 42px)/1.2 var(--serif); margin: 18px 0 22px; color: var(--fg); }
-.hero-serif em { color: var(--accent); }
 .hero-lead { color: var(--muted); font-size: 18px; max-width: 540px; margin: 0 0 32px; }
 .hero-lead a { color: var(--fg); text-decoration-color: var(--accent); text-underline-offset: 3px; }
+.tech-strip { list-style: none; padding: 0; margin: 26px 0 26px; display: flex; flex-wrap: wrap; gap: 10px; max-width: 620px; }
+.tech-strip li {
+  display: inline-flex; align-items: center; gap: 9px;
+  padding: 8px 15px 8px 11px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  font-size: 17px; font-weight: 500;
+}
+.tech-strip img { width: 20px; height: 20px; }
 .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
 
 .hero-photo { position: relative; justify-self: end; width: 100%; max-width: 400px; }
@@ -109,7 +117,7 @@ h3 { margin: 0; }
   border: 1px solid var(--line);
   border-radius: 12px;
   padding: 14px 18px;
-  font: 12.5px/1.6 var(--mono);
+  font: 11.5px/1.6 var(--mono);
   color: var(--fg);
   box-shadow: 0 18px 40px rgba(0,0,0,.45);
 }
@@ -195,17 +203,30 @@ h3 { margin: 0; }
 }
 .tile .ico img { width: 26px; height: 26px; object-fit: contain; }
 
-/* backend flow */
-.flow-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 56px; align-items: center; }
-.flow-grid h2 { font-size: clamp(26px, 3vw, 36px); }
-.ticks { list-style: none; padding: 0; margin: 24px 0 0; }
-.ticks li { position: relative; padding-left: 26px; margin-bottom: 10px; color: #c9cfcb; }
-.ticks li::before { content: "→"; position: absolute; left: 0; color: var(--accent); }
-.terminal { background: #0a0c0b; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
-.term-bar { display: flex; align-items: center; gap: 7px; padding: 12px 16px; border-bottom: 1px solid var(--line); background: var(--bg-2); }
-.term-bar i { width: 11px; height: 11px; border-radius: 50%; background: #2c3330; }
-.term-bar span { margin-left: 10px; font: 12px var(--mono); color: var(--muted); }
-.terminal pre { margin: 0; padding: 22px 24px; font: 13px/1.7 var(--mono); color: #cfd6d2; overflow-x: auto; }
+/* practices */
+.practices { display: grid; grid-template-columns: repeat(6, 1fr); gap: 18px; }
+.practice { grid-column: span 2; }
+.practice:nth-child(n+4) { grid-column: span 3; }
+@media (max-width: 980px) {
+  .practices { grid-template-columns: 1fr 1fr; }
+  .practice, .practice:nth-child(n+4) { grid-column: span 1; }
+  .practice:last-child { grid-column: 1 / -1; }
+}
+@media (max-width: 640px) {
+  .practices { grid-template-columns: 1fr; }
+}
+.practice {
+  display: flex; flex-direction: column;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 28px;
+  transition: border-color .15s;
+}
+.practice:hover { border-color: #36403c; }
+.practice h3 { font-size: 20px; margin-bottom: 12px; }
+.practice p:not(.meta) { color: #c9cfcb; margin: 0 0 20px; font-size: 15.5px; }
+.practice .meta { margin: auto 0 0; padding-top: 16px; border-top: 1px solid var(--line); color: var(--accent); }
 
 /* projects */
 .projects { display: grid; gap: 28px; }
@@ -305,7 +326,7 @@ h3 { margin: 0; }
 
 /* responsive */
 @media (max-width: 980px) {
-  .hero-in, .flow-grid, .contact { grid-template-columns: 1fr; }
+  .hero-in, .contact { grid-template-columns: 1fr; }
   .hero-photo { justify-self: start; max-width: 340px; margin: 10px 0 40px 14px; }
   .code-card { left: auto; right: -14px; bottom: -36px; }
   .about-body { columns: 1; }
@@ -342,6 +363,9 @@ h3 { margin: 0; }
   .tl-date { text-align: left; padding-top: 0; }
   .edu { flex-direction: column; align-items: flex-start; }
   .hero-photo { max-width: calc(100% - 18px); margin-left: 0; }
+  .tech-strip { gap: 8px; }
+  .tech-strip li { font-size: 14.5px; padding: 6px 12px 6px 9px; gap: 7px; }
+  .tech-strip img { width: 16px; height: 16px; }
   .code-card { font-size: 9.6px; right: -4px; left: 12px; padding: 12px 14px; }
   .form { padding: 22px; }
 }
