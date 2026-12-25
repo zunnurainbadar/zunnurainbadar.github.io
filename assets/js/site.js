@@ -13,22 +13,42 @@ links.addEventListener("click", (e) => {
 });
 
 // --- skills ---
-// [name, simpleicons slug (or null for a text glyph)]
+// [name, simpleicons slug or null, fallback line icon key]
+// line icons are simple 24x24 strokes, drawn to match the logo size
+const icons = {
+  braces: '<path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5a2 2 0 0 0 2 2h1"/><path d="M16 21h1a2 2 0 0 0 2-2v-5a2 2 0 0 1 2-2 2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1"/>',
+  swap: '<path d="M8 3 4 7l4 4"/><path d="M4 7h16"/><path d="m16 21 4-4-4-4"/><path d="M20 17H4"/>',
+  broadcast: '<path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"/><path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"/><circle cx="12" cy="12" r="2"/><path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5"/><path d="M19.1 4.9C23 8.8 23 15.1 19.1 19"/>',
+  queue: '<rect x="3" y="4" width="18" height="4" rx="1"/><rect x="3" y="10" width="18" height="4" rx="1"/><rect x="3" y="16" width="12" height="4" rx="1"/>',
+  network: '<rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/>',
+  building: '<rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01M12 6h.01M16 6h.01M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01"/>',
+  bolt: '<path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/>',
+  schema: '<rect x="2" y="3" width="8" height="7" rx="1"/><rect x="14" y="14" width="8" height="7" rx="1"/><path d="M10 6.5h3a2 2 0 0 1 2 2V14"/>',
+  route: '<circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/>',
+  cloud: '<path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/>',
+  split: '<path d="M16 3h5v5"/><path d="M8 3H3v5"/><path d="M12 22v-8.3a4 4 0 0 0-1.17-2.87L3 3"/><path d="m15 9 6-6"/>',
+  server: '<rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><path d="M6 6h.01M6 18h.01"/>',
+  globe: '<circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/>',
+  terminal: '<path d="m4 17 6-6-6-6"/><path d="M12 19h8"/>',
+  plug: '<path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/>',
+  code: '<path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/>',
+};
+
 const skills = {
   Backend: {
     note: "Where I spend most of my time.",
     items: [["Node.js", "nodedotjs"], ["NestJS", "nestjs"], ["Express", "express"], ["GraphQL", "graphql"],
-      ["REST APIs", null, "{ }"], ["WebSockets", null, "⇄"], ["Server-Sent Events", null, "⇢"], ["BullMQ", null, "≡"]],
+      ["REST APIs", null, "braces"], ["WebSockets", null, "swap"], ["Server-Sent Events", null, "broadcast"], ["BullMQ", null, "queue"]],
   },
   "Data & Messaging": {
     note: "Transactional stores, analytics and the streams in between.",
     items: [["PostgreSQL", "postgresql"], ["ClickHouse", "clickhouse"], ["Redis", "redis"], ["MongoDB", "mongodb"],
-      ["Apache Kafka", "apachekafka"], ["BigQuery", "googlebigquery"], ["Firebase", "firebase"], ["MQTT", "mqtt"]],
+      ["Apache Kafka", "apachekafka"], ["BigQuery", "googlebigquery", "schema"], ["Firebase", "firebase"], ["MQTT", "mqtt", "broadcast"]],
   },
   Architecture: {
     note: "The decisions that are expensive to change later.",
-    items: [["System design", null, "◇"], ["Multi-tenancy", null, "⊞"], ["Event-driven design", null, "↯"], ["Queue-based processing", null, "⇶"],
-      ["Data modeling", null, "⊟"], ["API design", null, "/api"]],
+    items: [["System design", null, "network"], ["Multi-tenancy", null, "building"], ["Event-driven design", null, "bolt"],
+      ["Queue-based processing", null, "queue"], ["Data modeling", null, "schema"], ["API design", null, "route"]],
   },
   Languages: {
     note: "TypeScript day to day, Go when throughput matters.",
@@ -40,27 +60,27 @@ const skills = {
   },
   "Cloud & DevOps": {
     note: "Getting it running and keeping it running.",
-    items: [["Docker", "docker"], ["Kubernetes", "kubernetes"], ["AWS", null, "aws"], ["Google Cloud", "googlecloud"],
+    items: [["Docker", "docker"], ["Kubernetes", "kubernetes"], ["AWS", null, "cloud"], ["Google Cloud", "googlecloud", "cloud"],
       ["Nginx", "nginx"], ["Jenkins", "jenkins"], ["Nx", "nx"]],
   },
   "DNS & Networking": {
     note: "From the Atrios years.",
-    items: [["dnsdist", null, "dist"], ["PowerDNS", null, "pdns"], ["Knot DNS", null, "knot"]],
+    items: [["dnsdist", null, "split"], ["PowerDNS", null, "server"], ["Knot DNS", null, "globe"]],
   },
   "AI-assisted dev": {
     note: "Agents for code generation, review and debugging; I own the design.",
-    items: [["Claude Code", "claude"], ["OpenAI Codex", null, ">_"], ["Cursor", "cursor"], ["MCP", null, "mcp"]],
+    items: [["Claude Code", "claude", "terminal"], ["OpenAI Codex", null, "terminal"], ["Cursor", "cursor", "code"], ["MCP", null, "plug"]],
   },
 };
 
 const tabsEl = document.getElementById("skill-tabs");
 const panelEl = document.getElementById("skill-panel");
 
-// every icon sits in the same fixed box, logo or text symbol
-function glyph(name, sym) {
+// every icon sits in the same fixed box, logo or line icon
+function lineIcon(key) {
   const g = document.createElement("span");
   g.className = "ico";
-  g.textContent = sym || name.replace(/[^A-Za-z ]/g, "").split(" ").map((w) => w[0]).join("").slice(0, 2);
+  g.innerHTML = `<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icons[key] || icons.code}</svg>`;
   return g;
 }
 
@@ -74,7 +94,7 @@ function showSkills(cat) {
   p.textContent = note;
   const grid = document.createElement("div");
   grid.className = "tiles";
-  items.forEach(([name, slug, sym]) => {
+  items.forEach(([name, slug, iconKey]) => {
     const t = document.createElement("div");
     t.className = "tile";
     if (slug) {
@@ -84,11 +104,11 @@ function showSkills(cat) {
       img.src = `https://cdn.simpleicons.org/${slug}/74c4a8`;
       img.alt = "";
       img.loading = "lazy";
-      img.onerror = () => box.replaceWith(glyph(name, sym));
+      img.onerror = () => box.replaceWith(lineIcon(iconKey));
       box.appendChild(img);
       t.appendChild(box);
     } else {
-      t.appendChild(glyph(name, sym));
+      t.appendChild(lineIcon(iconKey));
     }
     t.appendChild(document.createTextNode(name));
     grid.appendChild(t);
