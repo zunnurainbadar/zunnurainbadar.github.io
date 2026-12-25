@@ -59,8 +59,8 @@ const skills = {
     note: "Enough to ship the whole feature end to end.",
     items: [["React", "react"], ["Next.js", "nextdotjs"], ["Angular", "angular"], ["React Native", "react"], ["Ionic", "ionic"]],
   },
-  "Cloud & DevOps": {
-    note: "Getting it running and keeping it running.",
+  "Cloud, DevOps & Tooling": {
+    note: "Getting it built, shipped and kept running.",
     items: [["Docker", "docker"], ["Kubernetes", "kubernetes"], ["AWS", null, "cloud"], ["Google Cloud", "googlecloud", "cloud"],
       ["Nginx", "nginx"], ["Jenkins", "jenkins"], ["Nx", "nx"]],
   },
