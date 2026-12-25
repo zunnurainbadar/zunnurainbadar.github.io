@@ -162,13 +162,13 @@
         <div class="ai-grid">
           <article class="practice">
             <h3>One rulebook for every agent</h3>
-            <p>Every agent works from the same AGENTS.md: commands, architecture, code style, testing and git safety. The rules are strict: no <code>any</code>, prefer deleting code to adding it, never bypass hooks, never push to main without approval. Legacy code isn&#39;t treated as a design reference; before an agent changes it, it adds tests that pin down how it behaves today.</p>
-            <p class="meta">AGENTS.md · Git safety · Characterization tests</p>
+            <p>Every agent works from the same AGENTS.md: commands, architecture, code style, testing and git safety. The rules are strict: no <code>any</code>, prefer deleting code to adding it, never bypass hooks, never push to main without approval. Legacy code isn&#39;t treated as a design reference; before an agent changes it, it adds tests that pin down how it behaves today. Around 200 decision records explain why the system is built the way it is.</p>
+            <p class="meta">AGENTS.md · Decision records · Characterization tests</p>
           </article>
           <article class="practice">
-            <h3>Skills, loaded when needed</h3>
-            <p>Skills live in the repo, covering testing, refactoring, domain modeling, frontend, database migrations, security and Sentry triage. Agents load the relevant ones before touching code, so they get specialist guidance without carrying all of it into every session.</p>
-            <p class="meta">On-demand skills · Loaded per task</p>
+            <h3>Skills and tools, on demand</h3>
+            <p>Skills live in the repo, covering testing, refactoring, domain modeling, frontend, database migrations, security and Sentry triage. Agents load the relevant ones before touching code, so they get specialist guidance without carrying all of it into every session. They&#39;re also connected to Sentry, SonarQube, Figma, a real browser and a code graph, so they can investigate an issue, fix it and check the fix themselves.</p>
+            <p class="meta">On-demand skills · Sentry · Code graph · Browser</p>
           </article>
           <article class="practice">
             <h3>I define the behavior</h3>
@@ -186,9 +186,9 @@
             <p class="meta">OpenCodeReview · Small PRs</p>
           </article>
           <article class="practice">
-            <h3>Context, fast feedback and evals</h3>
-            <p>Agents are connected to Sentry, SonarQube, Figma, a real browser and a code graph, so they can investigate an issue, fix it and check the fix in the browser. Around 200 decision records explain why the system is built the way it is. Turborepo caching and on-demand <code>/preview</code> environments keep feedback fast, and the product agent runs repeatable evals before and after every change to its prompts, tools or skills.</p>
-            <p class="meta">Sentry · Code graph · Decision records · Evals</p>
+            <h3>Fast feedback loops</h3>
+            <p>Every loop is kept short, so the agent and I find out quickly when something is wrong, not at review time. Commits run only the tests related to the change, changed unit tests have a 500 ms budget, and Turborepo caching skips anything that hasn&#39;t changed, locally and in CI. A <code>/preview</code> comment on a PR spins up a live environment, and the product agent runs repeatable evals before and after every change to its prompts, tools or skills.</p>
+            <p class="meta">Related tests · 500 ms budget · Turborepo cache · /preview · Evals</p>
           </article>
         </div>
         <div class="ai-split">
