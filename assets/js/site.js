@@ -73,7 +73,7 @@ const skills = {
     items: [["PowerDNS", null, "server"], ["Knot DNS", null, "globe"]],
   },
   "AI-assisted dev": {
-    note: "Agents do the typing; rules, tests and checks keep them honest.",
+    note: "Agents do the typing, and rules, tests and checks keep them honest.",
     items: [["Claude Code", "claude", "terminal"], ["OpenCode", "opencode", "terminal"], ["Cursor", "cursor", "code"], ["MCP", null, "plug"], ["AGENTS.md", null, "book"], ["Agent skills", null, "puzzle"], ["OpenCodeReview", null, "review"], ["Evals", null, "gauge"]],
   },
 };

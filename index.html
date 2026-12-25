@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/site.css?v=11">
+  <link rel="stylesheet" href="assets/css/site.css?v=12">
 </head>
 <body>
 
@@ -127,7 +127,7 @@
       <div class="section-head">
         <p class="label">How I work</p>
         <h2>Engineering practices</h2>
-        <p class="muted">The stack changes from project to project. These habits don't. They're what I rely on when a codebase has to stay easy to change long after the first release. Most of my code is now written by AI agents, so these habits are also what keeps them on track.</p>
+        <p class="muted">The stack changes from project to project, but these habits stay the same. I rely on them when a codebase has to stay easy to change long after the first release, and since AI agents now write most of my code, they're also what keeps the agents on track.</p>
       </div>
       <div class="practices">
         <article class="practice">
@@ -137,32 +137,32 @@
         </article>
         <article class="practice">
           <h3>Test-Driven Development</h3>
-          <p>Most of my backend work starts with a failing test. Writing the test first makes me decide what the code should do before how it does it, keeps modules small, and gives me a safety net for refactoring. Value objects, business rules and workflows get unit tests; API flows get integration tests against a real database.</p>
+          <p>Most of my backend work starts with a failing test. Writing the test first makes me decide what the code should do before how it does it, keeps modules small, and gives me a safety net for refactoring. Value objects, business rules and workflows get unit tests, and API flows get integration tests against a real database.</p>
           <p class="meta">Vitest · Jest · Red, green, refactor</p>
         </article>
         <article class="practice">
           <h3>Extreme Programming</h3>
-          <p>I work in small steps: short-lived branches, small pull requests, continuous integration and frequent releases. I pair with teammates on the tricky problems, and more and more with AI agents, where I set the direction and review every change. Refactoring isn&#39;t a separate ticket; it&#39;s part of every change.</p>
+          <p>I work in small steps, with short-lived branches, small pull requests, continuous integration and frequent releases. I pair with teammates on the tricky problems, and more and more with AI agents, where I set the direction and review every change. I refactor as part of every change instead of leaving it for a separate ticket.</p>
           <p class="meta">Pairing · Small releases · CI · Continuous refactoring</p>
         </article>
         <article class="practice">
           <h3>Railway-oriented programming</h3>
-          <p>I write business workflows as a chain of small steps, where each step either passes its result along or switches the whole flow onto a failure track. Validation, permission checks, business rules and side effects each become one step. Errors are values the caller has to handle, not exceptions that surface three layers up, and the happy path reads top to bottom like the process it describes.</p>
+          <p>I write business workflows as a chain of small steps, where each step either passes its result along or switches the whole flow onto a failure track. Validation, permission checks, business rules and side effects each become one step. Errors come back as values the caller has to handle instead of exceptions that show up three layers away, and the happy path reads top to bottom like the process it describes.</p>
           <p class="meta">Composable steps · Explicit errors · Readable workflows</p>
         </article>
         <article class="practice">
           <h3>Design patterns</h3>
-          <p>I use patterns where they remove real complexity, not to decorate code. Specification for composable business rules like admission criteria, Strategy for swappable behaviour such as ID validation, Observer for reacting to application events, Factory for building complex forms and configs, and Repository to keep persistence out of the domain.</p>
+          <p>I only reach for a pattern when it removes real complexity. I use Specification for composable business rules like admission criteria, Strategy for swappable behaviour such as ID validation, Observer to react to application events, Factory to build complex forms and configs, and Repository to keep persistence out of the domain.</p>
           <p class="meta">Specification · Strategy · Observer · Factory · Repository</p>
         </article>
       </div>
       <div class="ai-block">
         <h3 class="sub-head">Working with AI agents</h3>
-        <p class="muted ai-intro">Agents write code faster than anyone can review it. So instead of relying on review to catch everything, I put the standards into the repository, where they&#39;re applied to every change automatically. My time goes into what to build and whether it&#39;s right.</p>
+        <p class="muted ai-intro">Agents write code faster than anyone can review it, so I don&#39;t rely on review to catch everything. I put the standards into the repository and they get applied to every change automatically. That leaves me more time to think about what to build and whether it&#39;s right.</p>
         <div class="ai-grid">
           <article class="practice">
             <h3>One rulebook for every agent</h3>
-            <p>Every agent works from the same AGENTS.md: commands, architecture, code style, testing and git safety. The rules are strict: no <code>any</code>, prefer deleting code to adding it, never bypass hooks, never push to main without approval. Legacy code isn&#39;t treated as a design reference; before an agent changes it, it adds tests that pin down how it behaves today.</p>
+            <p>Every agent works from the same AGENTS.md, which covers commands, architecture, code style, testing and git safety. The rules are strict. No <code>any</code>, prefer deleting code over adding it, never bypass hooks and never push to main without approval. Agents don&#39;t copy patterns from legacy code, and before they change it they add tests that pin down how it behaves today.</p>
             <p class="meta">AGENTS.md · Decision records · Characterization tests</p>
           </article>
           <article class="practice">
@@ -172,22 +172,22 @@
           </article>
           <article class="practice">
             <h3>I define the behavior</h3>
-            <p>For anything new, the agent proposes one to five acceptance examples and waits for me to confirm them. Then it writes a failing test, and only then the implementation. Every test has to protect a named business scenario; rendering-only tests aren&#39;t allowed. It&#39;s TDD, with the agent doing the typing.</p>
+            <p>For anything new, the agent proposes one to five acceptance examples and waits for me to confirm them. Then it writes a failing test, and only then the implementation. Every test has to protect a named business scenario, so tests that only check rendering aren&#39;t allowed. It&#39;s still TDD, the agent just does the typing.</p>
             <p class="meta">Acceptance examples · Test first</p>
           </article>
           <article class="practice">
             <h3>Checks that run themselves</h3>
-            <p>On commit: formatting, linting, related tests, test-quality rules, translation and type checks. On push: builds, full type checks, architecture rules and the full suite. On the PR: SonarCloud plus dead-code and duplication checks. Deslop guards module boundaries across the whole import graph, with legacy violations baselined so only new ones are blocked.</p>
+            <p>Every commit runs formatting, linting, related tests, test-quality rules, translation and type checks. Every push runs the build, full type checks, architecture rules and the full test suite. Pull requests also go through SonarCloud and dead-code and duplication checks. Deslop guards module boundaries across the whole import graph. Old violations are baselined, so only new ones get blocked.</p>
             <p class="meta">Commit · Push · PR · Deslop</p>
           </article>
           <article class="practice">
             <h3>AI review that keeps changes small</h3>
-            <p>OpenCodeReview comments on every non-draft PR using our own rules, looking for real defects rather than style. It advises; it doesn&#39;t block. PRs over 1,000 changed lines or 25 files get a request to split, which keeps every change reviewable.</p>
+            <p>OpenCodeReview comments on every non-draft PR using our own rules and looks for real defects rather than style. It only advises and never blocks a merge. If a PR goes over 1,000 changed lines or 25 files, it asks for a split, which keeps every change reviewable.</p>
             <p class="meta">OpenCodeReview · Small PRs</p>
           </article>
           <article class="practice">
             <h3>Fast feedback loops</h3>
-            <p>Every loop is kept short, so the agent and I find out quickly when something is wrong, not at review time. Commits run only the tests related to the change, and the product agent runs repeatable evals before and after every change to its prompts, tools or skills.</p>
+            <p>I keep every loop short so the agent and I find out early when something is wrong, instead of at review time. Commits only run the tests related to the change, and the product agent runs repeatable evals before and after every change to its prompts, tools or skills.</p>
             <p class="meta">Related tests · Evals</p>
           </article>
         </div>
@@ -196,7 +196,7 @@
           <div><span>Agents</span>Explore, write tests, implement, verify and respond to review.</div>
           <div><span>Automation</span>Enforces the standards on every change.</div>
         </div>
-        <p class="ai-close">The speed doesn&#39;t come from any one tool. It comes from clear intent, shared context, fast feedback and checks that don&#39;t depend on anyone remembering them.</p>
+        <p class="ai-close">None of this depends on one tool. What makes it fast is being clear about what I want, giving the agents the right context, getting feedback early and having checks that run without anyone having to remember them.</p>
       </div>
     </div>
   </section>
@@ -215,7 +215,7 @@
           <div class="project-body">
             <p class="meta">2024 – now · EdTech · SaaS</p>
             <h3>Blended</h3>
-            <p>An AI school operating system: student information, LMS, fees, admissions CRM and parent communication in one place, with AI agents that work alongside school staff. I focus on the backend and architecture: API design, tenant isolation between schools, and keeping the system coherent as it grows.</p>
+            <p>An AI-native operating system for schools, with AI agents that work alongside school staff. I focus on the backend and architecture, from API design and tenant isolation between schools to keeping the system coherent as it grows.</p>
             <ul class="chips"><li>TypeScript</li><li>Express</li><li>GraphQL</li><li>Redis</li><li>AI agents</li></ul>
             <a class="visit" href="https://www.get-blended.com" target="_blank" rel="noopener">get-blended.com ↗</a>
           </div>
@@ -237,7 +237,7 @@
           <div class="project-body">
             <p class="meta">2022 – 23 · DNS security</p>
             <h3>Atrios</h3>
-            <p>DNS-based security and filtering for ISPs, telcos and homes: content filtering, parental controls, app blocking and DDoS protection. I led the backend team, set up dnsdist in front of Knot resolvers, and built the ClickHouse analytics on top of the DNS logs.</p>
+            <p>DNS-based security and filtering for ISPs, telcos and homes, covering content filtering, parental controls, app blocking and DDoS protection. I led the backend team, set up dnsdist in front of Knot resolvers, and built the ClickHouse analytics on top of the DNS logs.</p>
             <ul class="chips"><li>dnsdist</li><li>Knot DNS</li><li>ClickHouse</li><li>Node.js</li><li>Go</li></ul>
             <a class="visit" href="https://atrios.io" target="_blank" rel="noopener">atrios.io ↗</a>
           </div>
@@ -270,7 +270,7 @@
       <div class="mini-grid">
         <div class="mini">
           <h4>Matador</h4>
-          <p>Lawful interception platform for telcos and ISPs: provisioning, mediation and handover of collected data. Backend lead; ingestion handled billions of records a day.</p>
+          <p>Lawful interception platform for telcos and ISPs that handles provisioning, mediation and handover of collected data. I was the backend lead, and ingestion handled billions of records a day.</p>
           <p class="meta">Node.js · Go · Python · ClickHouse</p>
         </div>
         <div class="mini">
@@ -314,8 +314,8 @@
             <h3>Full Stack Engineer <span>@ Blended</span></h3>
             <ul>
               <li>System design and architecture for a multi-tenant school platform, built with DDD and TDD.</li>
-              <li>Express and GraphQL APIs, Redis, tenant isolation and access scoping.</li>
-              <li>Work agent-first: shared rules and skills for agents, test-first acceptance examples, AI review and automated quality gates on every change.</li>
+              <li>Built Express and GraphQL APIs with tenant isolation and access scoping.</li>
+              <li>Work with AI coding agents, guided by shared rules and skills, with automated checks and AI review on every change.</li>
             </ul>
           </div>
         </li>
@@ -337,7 +337,7 @@
             <ul>
               <li>Led the team and owned architecture and system design across several products.</li>
               <li>Built Node.js REST APIs in TypeScript for SaaS products.</li>
-              <li>Wrote Go and Python services handling more than 2B rows a day; used Kafka for streams.</li>
+              <li>Wrote Go and Python services handling more than 2B rows a day, with Kafka for streams.</li>
               <li>Evaluated databases to find the right fit for our workloads.</li>
             </ul>
           </div>
@@ -348,8 +348,8 @@
             <h3>Software Engineer <span>@ Micromerger</span></h3>
             <ul>
               <li>REST APIs with NestJS, Express and CodeIgniter.</li>
-              <li>Frontends in Angular and React; deployments on AWS.</li>
-              <li>Complex queries across PostgreSQL, MongoDB, Firebase and BigQuery; ingestion over Pub/Sub and MQTT.</li>
+              <li>Built frontends in Angular and React and deployed on AWS.</li>
+              <li>Wrote complex queries across PostgreSQL, MongoDB, Firebase and BigQuery, and ingested data over Pub/Sub and MQTT.</li>
             </ul>
           </div>
         </li>
@@ -438,6 +438,6 @@
 </footer>
 
 <script src="assets/vendors/emailjs/emailjs.min.js"></script>
-<script src="assets/js/site.js?v=11"></script>
+<script src="assets/js/site.js?v=12"></script>
 </body>
 </html>

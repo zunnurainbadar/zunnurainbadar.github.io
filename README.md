@@ -24,6 +24,6 @@ python3 -m http.server 8765
 
 ## Notes
 
-- Skills are defined in the `skills` object in `assets/js/site.js`. Logos come from [Simple Icons](https://simpleicons.org); anything without a logo uses a line icon from the `icons` map in the same file.
+- Skills are defined in the `skills` object in `assets/js/site.js`. Logos come from [Simple Icons](https://simpleicons.org), and anything without a logo uses a line icon from the `icons` map in the same file.
 - The contact form sends through EmailJS (`@emailjs/browser`, loaded from `assets/vendors/emailjs`).
 - After changing CSS or JS, bump the `?v=` number on the `site.css` and `site.js` links in `index.html`, so browsers don't keep the old file.
