@@ -70,7 +70,7 @@ const skills = {
   },
   "AI-assisted dev": {
     note: "Agents for code generation, review and debugging; I own the design.",
-    items: [["Claude Code", "claude", "terminal"], ["OpenAI Codex", null, "terminal"], ["Cursor", "cursor", "code"], ["MCP", null, "plug"]],
+    items: [["Claude Code", "claude", "terminal"], ["OpenCode", "opencode", "terminal"], ["Cursor", "cursor", "code"], ["MCP", null, "plug"]],
   },
 };
 
