@@ -32,6 +32,7 @@ const icons = {
   terminal: '<path d="m4 17 6-6-6-6"/><path d="M12 19h8"/>',
   plug: '<path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/>',
   code: '<path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/>',
+  outbox: '<path d="M22 13v5a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-5"/><path d="M2 13h5l2 3h6l2-3h5"/><path d="M12 3v9"/><path d="m8 7 4-4 4 4"/>',
 };
 
 const skills = {
@@ -48,7 +49,7 @@ const skills = {
   Architecture: {
     note: "The decisions that are expensive to change later.",
     items: [["System design", null, "network"], ["Multi-tenancy", null, "building"], ["Event-driven design", null, "bolt"],
-      ["Queue-based processing", null, "queue"], ["Data modeling", null, "schema"], ["API design", null, "route"]],
+      ["Queue-based processing", null, "queue"], ["Outbox pattern", null, "outbox"], ["Data modeling", null, "schema"], ["API design", null, "route"]],
   },
   Languages: {
     note: "TypeScript day to day, Go when throughput matters.",
