@@ -65,7 +65,7 @@ const skills = {
   },
   "DNS & Networking": {
     note: "From the Atrios years.",
-    items: [["dnsdist", null, "split"], ["PowerDNS", null, "server"], ["Knot DNS", null, "globe"]],
+    items: [["PowerDNS", null, "server"], ["Knot DNS", null, "globe"]],
   },
   "AI-assisted dev": {
     note: "Agents for code generation, review and debugging; I own the design.",
