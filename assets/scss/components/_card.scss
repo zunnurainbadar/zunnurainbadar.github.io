@@ -295,3 +295,16 @@
 		}
 	}
 }
+
+/* project card: same look as service-card, text always visible */
+.project-card {
+  border: 1px solid $border-color;
+  border-radius: 3px;
+  padding: 22px 20px;
+  margin-bottom: 30px;
+  height: calc(100% - 30px);
+  transition: border-color .3s;
+}
+.project-card:hover { border-color: $primary; }
+.project-card .title { margin-bottom: 10px; }
+.project-card p { margin: 0; font-size: 15px; opacity: .8; }
