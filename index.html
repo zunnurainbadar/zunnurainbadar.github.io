@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/site.css?v=10">
+  <link rel="stylesheet" href="assets/css/site.css?v=11">
 </head>
 <body>
 
@@ -127,7 +127,7 @@
       <div class="section-head">
         <p class="label">How I work</p>
         <h2>Engineering practices</h2>
-        <p class="muted">The stack changes from project to project. These habits don't. They're what I rely on when a codebase has to stay easy to change long after the first release.</p>
+        <p class="muted">The stack changes from project to project. These habits don't. They're what I rely on when a codebase has to stay easy to change long after the first release. Most of my code is now written by AI agents, so these habits are also what keeps them on track.</p>
       </div>
       <div class="practices">
         <article class="practice">
@@ -155,6 +155,48 @@
           <p>I use patterns where they remove real complexity, not to decorate code. Specification for composable business rules like admission criteria, Strategy for swappable behaviour such as ID validation, Observer for reacting to application events, Factory for building complex forms and configs, and Repository to keep persistence out of the domain.</p>
           <p class="meta">Specification · Strategy · Observer · Factory · Repository</p>
         </article>
+      </div>
+      <div class="ai-block">
+        <h3 class="sub-head">Working with AI agents</h3>
+        <p class="muted ai-intro">Agents write code faster than anyone can review it. So instead of relying on review to catch everything, I put the standards into the repository, where they&#39;re applied to every change automatically. My time goes into what to build and whether it&#39;s right.</p>
+        <div class="ai-grid">
+          <article class="practice">
+            <h3>One rulebook for every agent</h3>
+            <p>Every agent works from the same AGENTS.md: commands, architecture, code style, testing and git safety. The rules are strict: no <code>any</code>, prefer deleting code to adding it, never bypass hooks, never push to main without approval. Legacy code isn&#39;t treated as a design reference; before an agent changes it, it adds tests that pin down how it behaves today.</p>
+            <p class="meta">AGENTS.md · Git safety · Characterization tests</p>
+          </article>
+          <article class="practice">
+            <h3>Skills, loaded when needed</h3>
+            <p>29 skills live in the repo, covering testing, refactoring, domain modeling, frontend, database migrations, security and Sentry triage. Agents load the relevant ones before touching code, so they get specialist guidance without carrying all of it into every session.</p>
+            <p class="meta">29 skills · Loaded per task</p>
+          </article>
+          <article class="practice">
+            <h3>I define the behavior</h3>
+            <p>For anything new, the agent proposes one to five acceptance examples and waits for me to confirm them. Then it writes a failing test, and only then the implementation. Every test has to protect a named business scenario; rendering-only tests aren&#39;t allowed. It&#39;s TDD, with the agent doing the typing.</p>
+            <p class="meta">Acceptance examples · Test first</p>
+          </article>
+          <article class="practice">
+            <h3>Checks that run themselves</h3>
+            <p>On commit: formatting, linting, related tests, test-quality rules, translation and type checks. On push: builds, full type checks, architecture rules, the full suite and a 500 ms budget for changed unit tests. On the PR: SonarCloud plus dead-code and duplication checks. Deslop guards module boundaries across the whole import graph, with legacy violations baselined so only new ones are blocked.</p>
+            <p class="meta">Commit · Push · PR · Deslop</p>
+          </article>
+          <article class="practice">
+            <h3>AI review that keeps changes small</h3>
+            <p>OpenCodeReview comments on every non-draft PR using our own rules, looking for real defects rather than style. It advises; it doesn&#39;t block. PRs over 1,000 changed lines or 25 files get a request to split, which keeps every change reviewable.</p>
+            <p class="meta">OpenCodeReview · Small PRs</p>
+          </article>
+          <article class="practice">
+            <h3>Context, fast feedback and evals</h3>
+            <p>Agents are connected to Sentry, SonarQube, Figma, a real browser and a code graph, so they can investigate an issue, fix it and check the fix in the browser. Around 200 decision records explain why the system is built the way it is. Turborepo caching and on-demand <code>/preview</code> environments keep feedback fast, and the product agent runs repeatable evals before and after every change to its prompts, tools or skills.</p>
+            <p class="meta">Sentry · Code graph · Decision records · Evals</p>
+          </article>
+        </div>
+        <div class="ai-split">
+          <div><span>Me</span>Define the problem, confirm the scenarios, make the design calls and own the result.</div>
+          <div><span>Agents</span>Explore, write tests, implement, verify and respond to review.</div>
+          <div><span>Automation</span>Enforces the standards on every change.</div>
+        </div>
+        <p class="ai-close">The speed doesn&#39;t come from any one tool. It comes from clear intent, shared context, fast feedback and checks that don&#39;t depend on anyone remembering them.</p>
       </div>
     </div>
   </section>
@@ -273,7 +315,7 @@
             <ul>
               <li>System design and architecture for a multi-tenant school platform, built with DDD and TDD.</li>
               <li>Express and GraphQL APIs, Redis, tenant isolation and access scoping.</li>
-              <li>Use AI coding agents for implementation, review and debugging, and own the design decisions around them.</li>
+              <li>Work agent-first: shared rules and skills for agents, test-first acceptance examples, AI review and automated quality gates on every change.</li>
             </ul>
           </div>
         </li>
@@ -396,6 +438,6 @@
 </footer>
 
 <script src="assets/vendors/emailjs/emailjs.min.js"></script>
-<script src="assets/js/site.js?v=10"></script>
+<script src="assets/js/site.js?v=11"></script>
 </body>
 </html>

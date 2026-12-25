@@ -32,6 +32,10 @@ const icons = {
   terminal: '<path d="m4 17 6-6-6-6"/><path d="M12 19h8"/>',
   plug: '<path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/>',
   code: '<path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/>',
+  book: '<path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/><path d="M8 7h8"/><path d="M8 11h6"/>',
+  puzzle: '<path d="M19.44 7.85c-.49.49-1.06.75-1.71.75a2.4 2.4 0 0 1-2.4-2.4c0-.65.26-1.22.75-1.71L14.5 2.9a1 1 0 0 0-1.41 0L11 5H8a1 1 0 0 0-1 1v3l-2.1 2.1a1 1 0 0 0 0 1.4l1.6 1.6c.5-.5 1.1-.8 1.7-.8a2.4 2.4 0 0 1 2.4 2.4c0 .6-.3 1.2-.8 1.7l1.6 1.6a1 1 0 0 0 1.4 0L16 17v-3h3a1 1 0 0 0 1-1v-3l1.1-1.1a1 1 0 0 0 0-1.4z"/>',
+  review: '<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="m9 10 2 2 4-4"/>',
+  gauge: '<path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/>',
   outbox: '<path d="M22 13v5a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-5"/><path d="M2 13h5l2 3h6l2-3h5"/><path d="M12 3v9"/><path d="m8 7 4-4 4 4"/>',
 };
 
@@ -62,15 +66,15 @@ const skills = {
   "Cloud, DevOps & Tooling": {
     note: "Getting it built, shipped and kept running.",
     items: [["Docker", "docker"], ["Kubernetes", "kubernetes"], ["AWS", null, "cloud"], ["Google Cloud", "googlecloud", "cloud"],
-      ["Nginx", "nginx"], ["Jenkins", "jenkins"], ["Nx", "nx"]],
+      ["Nginx", "nginx"], ["Jenkins", "jenkins"], ["Nx", "nx"], ["Turborepo", "turborepo"], ["SonarCloud", "sonarqubecloud", "review"], ["Sentry", "sentry", "gauge"]],
   },
   "DNS & Networking": {
     note: "From the Atrios years.",
     items: [["PowerDNS", null, "server"], ["Knot DNS", null, "globe"]],
   },
   "AI-assisted dev": {
-    note: "Agents for code generation, review and debugging; I own the design.",
-    items: [["Claude Code", "claude", "terminal"], ["OpenCode", "opencode", "terminal"], ["Cursor", "cursor", "code"], ["MCP", null, "plug"]],
+    note: "Agents do the typing; rules, tests and checks keep them honest.",
+    items: [["Claude Code", "claude", "terminal"], ["OpenCode", "opencode", "terminal"], ["Cursor", "cursor", "code"], ["MCP", null, "plug"], ["AGENTS.md", null, "book"], ["Agent skills", null, "puzzle"], ["OpenCodeReview", null, "review"], ["Evals", null, "gauge"]],
   },
 };
 
