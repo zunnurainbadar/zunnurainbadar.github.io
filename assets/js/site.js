@@ -39,12 +39,12 @@ const skills = {
   Backend: {
     note: "Where I spend most of my time.",
     items: [["Node.js", "nodedotjs"], ["NestJS", "nestjs"], ["Express", "express"], ["GraphQL", "graphql"],
-      ["REST APIs", null, "braces"], ["WebSockets", null, "swap"], ["Server-Sent Events", null, "broadcast"], ["BullMQ", null, "queue"]],
+      ["REST APIs", null, "braces"], ["WebSockets", null, "swap"], ["Server-Sent Events", null, "broadcast"]],
   },
   "Data & Messaging": {
     note: "Transactional stores, analytics and the streams in between.",
     items: [["PostgreSQL", "postgresql"], ["ClickHouse", "clickhouse"], ["Redis", "redis"], ["MongoDB", "mongodb"],
-      ["Apache Kafka", "apachekafka"], ["BigQuery", "googlebigquery", "schema"], ["Firebase", "firebase"], ["MQTT", "mqtt", "broadcast"]],
+      ["Apache Kafka", "apachekafka"], ["BullMQ", null, "queue"], ["BigQuery", "googlebigquery", "schema"], ["Firebase", "firebase"], ["MQTT", "mqtt", "broadcast"]],
   },
   Architecture: {
     note: "The decisions that are expensive to change later.",
