@@ -3,292 +3,376 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Zunnurain Badar</title>
-  <meta name="description" content="Zunnurain Badar, software engineer in Islamabad. Backend systems, multi-tenant SaaS, data pipelines and ClickHouse.">
-  <meta property="og:title" content="Zunnurain Badar">
-  <meta property="og:description" content="Software engineer in Islamabad. Mostly backend: APIs, Postgres, queues, data pipelines.">
+  <title>Zunnurain Badar · Senior Software Engineer</title>
+  <meta name="description" content="Zunnurain Badar, senior software engineer in Islamabad. Backend engineering, system architecture, multi-tenant SaaS and data pipelines.">
+  <meta property="og:title" content="Zunnurain Badar · Senior Software Engineer">
+  <meta property="og:description" content="Backend engineering and systems architecture. Node.js, NestJS, PostgreSQL, Kafka, ClickHouse.">
   <meta property="og:image" content="https://zunnurainbadar.github.io/assets/imgs/me.jpg">
   <link rel="icon" href="assets/imgs/fav.ico">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body>
 
-<div class="page">
+<header class="nav" id="top">
+  <div class="wrap nav-in">
+    <a href="#top" class="brand"><span class="mono-mark">ZB</span>Zunnurain</a>
+    <nav class="nav-links" id="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="btn btn-small nav-cta">Get in touch</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
 
-  <header class="top">
-    <img src="assets/imgs/me.jpg" alt="Zunnurain Badar" class="me" width="88" height="88">
-    <div>
-      <h1>Zunnurain Badar</h1>
-      <p class="sub">Software engineer in Islamabad. Mostly backend.</p>
-      <p class="links">
-        <a href="mailto:zunnurainbadar@gmail.com">Email</a>
-        <a href="https://github.com/zunnurainbadar" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://www.linkedin.com/in/zunnurainbadar/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://stackoverflow.com/users/7608629/zunnurain-badar" target="_blank" rel="noopener">Stack Overflow</a>
-        <a href="https://raw.githubusercontent.com/zunnurainbadar/resume/main/Zunnurain%20Badar%20Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
-      </p>
-    </div>
-  </header>
+<main>
 
-  <nav class="jump">
-    <a href="#about">About</a>
-    <a href="#work">Work</a>
-    <a href="#backend">How I build</a>
-    <a href="#projects">Projects</a>
-    <a href="#skills">Skills</a>
-    <a href="#contact">Contact</a>
-  </nav>
-
-  <section id="about">
-    <h2>About</h2>
-    <p>
-      I've been writing software professionally since 2017. Most of that time has gone into the parts users
-      never see: APIs, database design, background jobs, and the pipelines that move data around.
-    </p>
-    <p>
-      Right now I'm a full stack engineer at <strong>Blended</strong>, working on an AI operating system
-      for schools. In practice that means a lot of backend and architecture work: how the API is shaped,
-      how tenant data is kept apart, what runs in the request and what goes to a queue.
-    </p>
-    <p>
-      Before that I led backend teams on telecom and DNS security products, where the pipelines ingested over
-      2.5 billion rows a day into ClickHouse. That work taught me to get the data model right first and worry
-      about the code second.
-    </p>
-    <p>
-      These days I use AI coding agents heavily. They take a good share of the routine implementation and the
-      first round of review, which leaves me more time for design decisions.
-    </p>
-    <p class="now"><span>Now</span> Blended &middot; reading about distributed systems &middot; going deeper on Kubernetes and Kafka</p>
-  </section>
-
-  <section id="work">
-    <h2>Work</h2>
-
-    <div class="row">
-      <div class="when">Aug 2024 &ndash; now</div>
-      <div class="what">
-        <h3>Full Stack Engineer, <span>Blended</span></h3>
-        <p>Backend and architecture for a multi-tenant school platform (SIS, LMS, admissions, fees). Express and GraphQL APIs, Redis,
-          tenant isolation and access scoping. A lot of the day-to-day implementation and review runs through
-          AI agents that I direct and check.</p>
-        <p class="stack">TypeScript &middot; Express &middot; GraphQL &middot; Redis &middot; React</p>
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div class="hero-text">
+        <p class="eyebrow">Senior Software Engineer &middot; Islamabad, Pakistan</p>
+        <h1>Zunnurain<br>Badar</h1>
+        <p class="hero-serif">Backend &amp; systems <em>architecture.</em></p>
+        <p class="hero-lead">
+          I design and build the parts of a product people don't see: APIs, data models, queues and the
+          pipelines behind them. 9+ years in, currently doing backend and architecture at
+          <a href="https://www.get-blended.com" target="_blank" rel="noopener">Blended</a>.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn">See my work</a>
+          <a href="https://raw.githubusercontent.com/zunnurainbadar/resume/main/Zunnurain%20Badar%20Resume.pdf" target="_blank" rel="noopener" class="btn btn-ghost">Resume</a>
+        </div>
       </div>
-    </div>
 
-    <div class="row">
-      <div class="when">Sep 2023 &ndash; Aug 2024</div>
-      <div class="what">
-        <h3>Full Stack Developer, <span>AIO</span></h3>
-        <p>Built and maintained NestJS and Next.js applications for a restaurant platform. Owned the Postgres schema
-          design and the multi-tenancy layer, so many restaurants could share the system with their data kept separate.</p>
-        <p class="stack">NestJS &middot; Next.js &middot; PostgreSQL</p>
-      </div>
-    </div>
-
-    <div class="row">
-      <div class="when">Jul 2021 &ndash; Sep 2023</div>
-      <div class="what">
-        <h3>Senior Software Engineer &amp; Team Lead, <span>IotaScale / TechAvenue</span></h3>
-        <p>Led the backend team and did most of the system design for a group of DNS security and telecom
-          data products (Atrios, Matador, Quantum BI, Vortex, Genesis). Node.js APIs on top, Go and Python
-          workers underneath handling 2B+ rows a day, Kafka in between, ClickHouse for storage. I also
-          evaluated databases for these workloads before we committed to one.</p>
-        <p class="stack">Node.js &middot; Go &middot; Python &middot; Kafka &middot; ClickHouse &middot; dnsdist &middot; Knot DNS</p>
-      </div>
-    </div>
-
-    <div class="row">
-      <div class="when">Mar 2018 &ndash; Jul 2021</div>
-      <div class="what">
-        <h3>Software Engineer, <span>Micromerger</span></h3>
-        <p>REST APIs in NestJS, Express and CodeIgniter. Angular and React on the frontend, deployments on AWS.
-          Worked with Postgres, MongoDB, Firebase and BigQuery, with data coming in over Google Pub/Sub and MQTT.</p>
-        <p class="stack">NestJS &middot; Express &middot; Angular &middot; React &middot; AWS &middot; BigQuery</p>
-      </div>
-    </div>
-
-    <div class="row">
-      <div class="when">Jun 2017 &ndash; Mar 2018</div>
-      <div class="what">
-        <h3>Full Stack Engineer, <span>Hybridlogics</span></h3>
-        <p>First job. REST APIs with Express, Sails and LoopBack on MongoDB.</p>
+      <div class="hero-photo">
+        <div class="photo-frame">
+          <img src="assets/imgs/me.jpg" alt="Zunnurain Badar" width="400" height="400">
+        </div>
+        <pre class="code-card"><span class="k">const</span> me = {
+  role: <span class="s">"Senior Software Engineer"</span>,
+  focus: [<span class="s">"backend"</span>, <span class="s">"architecture"</span>, <span class="s">"data"</span>],
+  stack: [<span class="s">"Node"</span>, <span class="s">"NestJS"</span>, <span class="s">"Postgres"</span>, <span class="s">"Kafka"</span>],
+  now: <span class="s">"Blended"</span>,
+};</pre>
       </div>
     </div>
   </section>
 
-  <section id="backend">
-    <h2>How I usually build a backend</h2>
-    <p>
-      Every project is different, but most of the systems I've worked on end up with roughly this shape.
-      The request path stays short, and anything slow or retryable goes to a worker.
-    </p>
-<pre class="flow" aria-label="Diagram of a typical backend layout">
-  client
-    |
-    v
-  API  (NestJS / Express, REST or GraphQL)
-    |   auth -> resolve tenant -> scope every query to it
-    |
-    +--> Postgres          source of truth, tenant_id on every row
-    |
-    +--> Redis             cache, sessions, rate limits
-    |
-    +--> BullMQ --> workers          emails, imports, reports
-    |
-    +--> Kafka  --> Go consumers --> ClickHouse --> dashboards
-</pre>
-    <p>A few things I've learned to do early:</p>
-    <ul>
-      <li>Put the tenant check in one place in the data layer, not in every handler. It's the bug that hurts most when it slips.</li>
-      <li>Keep analytics out of the main database. Postgres for transactions, ClickHouse for the heavy reads.</li>
-      <li>Make jobs idempotent before making them fast. They will run twice at some point.</li>
-      <li>Write the migration and the rollback together.</li>
-    </ul>
-  </section>
-
-  <section id="projects">
-    <h2>Projects</h2>
-
-    <div class="row">
-      <div class="when">2024 &ndash; now</div>
-      <div class="what">
-        <h3><a href="https://www.get-blended.com" target="_blank" rel="noopener">Blended</a></h3>
-        <p>An AI school operating system: student information, LMS, fees, admissions CRM and parent
-          communication in one place, with AI agents that act as teammates for school staff. Used by schools
-          in several countries. I work mostly on the backend and on architecture: API design, how tenant
-          data is isolated between schools, and how the pieces fit together as the product grows.</p>
-        <p class="stack">TypeScript &middot; Express &middot; GraphQL &middot; Redis &middot; React &middot; AI agents</p>
-      </div>
-    </div>
-
-    <div class="row">
-      <div class="when">2023 &ndash; 24</div>
-      <div class="what">
-        <h3><a href="https://aioapp.com" target="_blank" rel="noopener">AIO</a></h3>
-        <p>All-in-one platform for restaurants: ordering and payments, marketing, staff, inventory, back office
-          and analytics. I worked across the stack in NestJS and Next.js, designed the Postgres schemas and built
-          the multi-tenancy that keeps each restaurant's data separate.</p>
-        <p class="stack">NestJS &middot; Next.js &middot; PostgreSQL</p>
-      </div>
-    </div>
-
-    <div class="row">
-      <div class="when">2022 &ndash; 23</div>
-      <div class="what">
-        <h3><a href="https://atrios.io" target="_blank" rel="noopener">Atrios</a></h3>
-        <p>DNS-based security and filtering for ISPs, telcos and homes: content filtering, parental controls,
-          app blocking and DDoS protection. I led the backend, set up dnsdist in front of Knot resolvers,
-          and built the ClickHouse analytics on top of the DNS logs.</p>
-        <p class="stack">dnsdist &middot; Knot DNS &middot; ClickHouse &middot; Node.js &middot; Go</p>
-      </div>
-    </div>
-
-    <div class="row">
-      <div class="when">2019 &ndash; 21</div>
-      <div class="what">
-        <h3><a href="https://falaya.com" target="_blank" rel="noopener">Falaya</a></h3>
-        <p>Real estate marketplace in the US that covers the whole sale, from listing a property to accepting an
-          offer, with the paperwork done digitally. I led the web and mobile team, wrote frontend and backend
-          code, and ran the AWS deployments.</p>
-        <p class="stack">Web &amp; mobile &middot; Node.js &middot; AWS</p>
-      </div>
-    </div>
-
-    <div class="row">
-      <div class="when">2018 &ndash; 19</div>
-      <div class="what">
-        <h3><a href="https://www.propdispatch.com" target="_blank" rel="noopener">Propdispatch</a></h3>
-        <p>Multi-tenant app for tracking sand jobs, loads and the companies involved, in real time.
-          Backend work, GCP cloud functions, and a schema that grew past 100 tables.</p>
-        <p class="stack">Node.js &middot; SQL &middot; GCP</p>
-      </div>
-    </div>
-
-    <div class="row">
-      <div class="when">IotaScale</div>
-      <div class="what">
-        <h3>Matador</h3>
-        <p>Lawful interception platform for telecom operators and ISPs. It automates provisioning, mediation
-          and handover of collected data to the required specs. Backend lead; the ingestion side handled billions
-          of records a day.</p>
-        <p class="stack">Node.js &middot; Go &middot; Python &middot; ClickHouse</p>
-      </div>
-    </div>
-
-    <div class="row">
-      <div class="when">IotaScale</div>
-      <div class="what">
-        <h3>Quantum BI, Vortex &amp; Genesis</h3>
-        <p>Three related telecom data products. Quantum BI showed operators usage trends so they could design
-          better packages. Vortex handled inter-carrier settlement and CDR reconciliation, pulling files from
-          several SFTP sources. Genesis was big data as a service, from terabytes up to petabytes.
-          All three ran on the same ClickHouse-based ingestion work.</p>
-        <p class="stack">Node.js &middot; Go &middot; ClickHouse</p>
-      </div>
-    </div>
-
-    <div class="row">
-      <div class="when">Open source</div>
-      <div class="what">
-        <h3><a href="https://github.com/zunnurainbadar/query-maker" target="_blank" rel="noopener">query-maker</a></h3>
-        <p>Small npm package with no dependencies that builds SQL queries from plain objects and arrays.</p>
-        <p class="stack">JavaScript &middot; npm</p>
+  <section id="about" class="section">
+    <div class="wrap">
+      <div class="about-card">
+        <div class="about-head">
+          <p class="label">About</p>
+          <h2>Senior Software Engineer <span class="muted">| Backend &amp; Systems Architecture</span></h2>
+        </div>
+        <div class="about-body">
+          <p>I'm a Senior Software Engineer based in Islamabad, Pakistan, with 9+ years of experience building software systems, primarily focused on backend engineering, distributed systems, data infrastructure, and system architecture.</p>
+          <p>Currently, I'm a Full Stack Engineer at <strong>Blended</strong>, where I focus primarily on backend development, system design, and architecture. I work with Node.js, NestJS, Express, and PostgreSQL to build scalable APIs, design robust data models, and develop reliable backend services.</p>
+          <p>My experience spans designing multi-tenant architectures, building asynchronous processing systems with BullMQ, implementing event-driven architectures with Kafka, and developing real-time communication systems using WebSockets and Server-Sent Events (SSE). I place particular emphasis on data modeling, system reliability, scalability, and making architectural decisions that hold up as products evolve.</p>
+          <p>Previously, I worked extensively in data engineering and backend development, building systems that ingested and queried <strong>2B+ rows of data per day using ClickHouse</strong> for telecom and DNS security products. Alongside hands-on engineering, I led backend teams responsible for designing and delivering these systems.</p>
+          <p>I'm also actively integrating AI coding agents into my engineering workflow, using them for code generation, reviews, debugging, and accelerating development. This allows me to spend more time on higher-level engineering decisions, system design, and architecture.</p>
+          <p>I enjoy working on complex engineering problems, designing systems that scale, and turning challenging technical requirements into reliable software.</p>
+        </div>
+        <div class="stats">
+          <div><b>9+ years</b><span>Experience</span></div>
+          <div><b>2B+ rows/day</b><span>Largest pipeline</span></div>
+          <div><b>Multi-tenant SaaS</b><span>Specialty</span></div>
+          <div class="stats-links">
+            <a href="https://github.com/zunnurainbadar" target="_blank" rel="noopener" aria-label="GitHub"><img src="https://cdn.simpleicons.org/github/e9ece9" alt="" width="18" height="18"></a>
+            <a href="https://www.linkedin.com/in/zunnurainbadar/" target="_blank" rel="noopener" aria-label="LinkedIn" class="txt-icon">in</a>
+            <a href="https://stackoverflow.com/users/7608629/zunnurain-badar" target="_blank" rel="noopener" aria-label="Stack Overflow"><img src="https://cdn.simpleicons.org/stackoverflow/e9ece9" alt="" width="18" height="18"></a>
+            <a href="https://www.upwork.com/freelancers/~0183f8109692985d96" target="_blank" rel="noopener" aria-label="Upwork"><img src="https://cdn.simpleicons.org/upwork/e9ece9" alt="" width="18" height="18"></a>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <section id="skills">
-    <h2>Skills</h2>
-    <dl class="skills">
-      <dt>Languages</dt><dd>TypeScript, JavaScript, Go, Python</dd>
-      <dt>Backend</dt><dd>Node.js, NestJS, Express, GraphQL, REST, WebSockets, SSE</dd>
-      <dt>Databases</dt><dd>PostgreSQL, ClickHouse, MongoDB, Redis, BigQuery, Firebase</dd>
-      <dt>Queues &amp; streams</dt><dd>Kafka, BullMQ, Google Pub/Sub, MQTT</dd>
-      <dt>Frontend</dt><dd>React, Next.js, Angular, React Native</dd>
-      <dt>Infra</dt><dd>Docker, Kubernetes, AWS, GCP, Nginx, Jenkins, Nx</dd>
-      <dt>DNS</dt><dd>dnsdist, PowerDNS, Knot DNS</dd>
-      <dt>Other</dt><dd>System design, multi-tenancy, leading small teams, code review, working with AI coding agents</dd>
-    </dl>
-  </section>
-
-  <section id="said">
-    <h2>From clients</h2>
-    <blockquote>
-      <p>Zunnurain is truly the best. Always helpful and prompt, he is great at fixing things when stuff changes, and gets it done quickly at a fair price.</p>
-      <cite>Steve V.</cite>
-    </blockquote>
-    <blockquote>
-      <p>Worked well with Zunnurain and communication was great throughout the whole project. Would work with him again in future and I highly recommend him.</p>
-      <cite>Artwell K.</cite>
-    </blockquote>
-  </section>
-
-  <section id="contact">
-    <h2>Contact</h2>
-    <p>
-      The quickest way to reach me is <a href="mailto:zunnurainbadar@gmail.com">zunnurainbadar@gmail.com</a>.
-      You can also leave a message here and it'll land in the same inbox.
-    </p>
-    <form id="contact-form" class="form">
-      <label>Name <input name="full_name" type="text" required></label>
-      <label>Email <input name="email" type="email" required></label>
-      <label class="wide">Message <textarea name="message" rows="5" required></textarea></label>
-      <div class="wide actions">
-        <button type="submit">Send</button>
-        <span id="form-status" role="status"></span>
+  <section id="skills" class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="label">Tech stack</p>
+        <h2>Skills</h2>
+        <p class="muted">Grouped the way I actually use them. Pick a category.</p>
       </div>
-    </form>
+      <div class="skills">
+        <div class="skill-tabs" role="tablist" id="skill-tabs"></div>
+        <div class="skill-panel" id="skill-panel" role="tabpanel"></div>
+      </div>
+    </div>
   </section>
 
-  <footer>
-    <p>&copy; 2026 Zunnurain Badar</p>
-  </footer>
+  <section class="section">
+    <div class="wrap flow-grid">
+      <div>
+        <p class="label">How I build</p>
+        <h2>The shape most of my backends end up with</h2>
+        <p class="muted">Every project is different, but the pattern repeats: keep the request path short, push anything slow or retryable to a worker, and keep analytics away from the transactional database.</p>
+        <ul class="ticks">
+          <li>Tenant scoping lives in one place in the data layer, not in every handler.</li>
+          <li>Postgres for transactions, ClickHouse for the heavy reads.</li>
+          <li>Jobs are idempotent before they're fast. They will run twice.</li>
+          <li>Every migration ships with its rollback.</li>
+        </ul>
+      </div>
+      <div class="terminal">
+        <div class="term-bar"><i></i><i></i><i></i><span>backend.txt</span></div>
+<pre>client
+  │
+  ▼
+API   NestJS / Express · REST or GraphQL
+  │   auth → resolve tenant → scope queries
+  │
+  ├──► Postgres       source of truth
+  ├──► Redis          cache · sessions · rate limits
+  ├──► BullMQ ──► workers     emails · imports · reports
+  └──► Kafka  ──► consumers ──► ClickHouse ──► dashboards</pre>
+      </div>
+    </div>
+  </section>
 
-</div>
+  <section id="projects" class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="label">Selected work</p>
+        <h2>Projects</h2>
+        <p class="muted">Products I've built or led the backend for.</p>
+      </div>
+
+      <div class="projects">
+        <article class="project">
+          <a class="shot" href="https://www.get-blended.com" target="_blank" rel="noopener"><img src="assets/imgs/projects/blended.jpg" alt="Blended website" loading="lazy"></a>
+          <div class="project-body">
+            <p class="meta">2024 – now · EdTech · SaaS</p>
+            <h3>Blended</h3>
+            <p>An AI school operating system: student information, LMS, fees, admissions CRM and parent communication in one place, with AI agents that work alongside school staff. I focus on the backend and architecture: API design, tenant isolation between schools, and keeping the system coherent as it grows.</p>
+            <ul class="chips"><li>TypeScript</li><li>Express</li><li>GraphQL</li><li>Redis</li><li>AI agents</li></ul>
+            <a class="visit" href="https://www.get-blended.com" target="_blank" rel="noopener">get-blended.com ↗</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <a class="shot" href="https://aioapp.com" target="_blank" rel="noopener"><img src="assets/imgs/projects/aio.jpg" alt="AIO website" loading="lazy"></a>
+          <div class="project-body">
+            <p class="meta">2023 – 24 · Restaurants · SaaS</p>
+            <h3>AIO</h3>
+            <p>All-in-one platform for restaurants covering ordering and payments, marketing, staff, inventory, back office and analytics. I worked across the stack in NestJS and Next.js, designed the Postgres schemas and built the multi-tenancy that keeps each restaurant's data separate.</p>
+            <ul class="chips"><li>NestJS</li><li>Next.js</li><li>PostgreSQL</li><li>Multi-tenancy</li></ul>
+            <a class="visit" href="https://aioapp.com" target="_blank" rel="noopener">aioapp.com ↗</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <a class="shot" href="https://atrios.io" target="_blank" rel="noopener"><img src="assets/imgs/projects/atrios.jpg" alt="Atrios website" loading="lazy"></a>
+          <div class="project-body">
+            <p class="meta">2022 – 23 · DNS security</p>
+            <h3>Atrios</h3>
+            <p>DNS-based security and filtering for ISPs, telcos and homes: content filtering, parental controls, app blocking and DDoS protection. I led the backend team, set up dnsdist in front of Knot resolvers, and built the ClickHouse analytics on top of the DNS logs.</p>
+            <ul class="chips"><li>dnsdist</li><li>Knot DNS</li><li>ClickHouse</li><li>Node.js</li><li>Go</li></ul>
+            <a class="visit" href="https://atrios.io" target="_blank" rel="noopener">atrios.io ↗</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <a class="shot" href="https://falaya.com" target="_blank" rel="noopener"><img src="assets/imgs/projects/falaya.jpg" alt="Falaya website" loading="lazy"></a>
+          <div class="project-body">
+            <p class="meta">2019 – 21 · Real estate</p>
+            <h3>Falaya</h3>
+            <p>Real estate marketplace that covers the whole sale, from listing a property to accepting an offer, with the paperwork done digitally. I led the web and mobile team, wrote frontend and backend code, and ran the AWS deployments.</p>
+            <ul class="chips"><li>Node.js</li><li>Web &amp; mobile</li><li>AWS</li></ul>
+            <a class="visit" href="https://falaya.com" target="_blank" rel="noopener">falaya.com ↗</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <a class="shot" href="https://www.propdispatch.com" target="_blank" rel="noopener"><img src="assets/imgs/projects/propdispatch.jpg" alt="Propdispatch website" loading="lazy"></a>
+          <div class="project-body">
+            <p class="meta">2018 – 19 · Logistics</p>
+            <h3>Propdispatch</h3>
+            <p>Multi-tenant app for tracking proppant (frac sand) jobs, loads and the companies involved, in real time. Backend work, GCP cloud functions, and a schema that grew past 100 tables.</p>
+            <ul class="chips"><li>Node.js</li><li>SQL</li><li>GCP</li></ul>
+            <a class="visit" href="https://www.propdispatch.com" target="_blank" rel="noopener">propdispatch.com ↗</a>
+          </div>
+        </article>
+      </div>
+
+      <h3 class="sub-head">Telecom &amp; data products <span class="muted">· IotaScale, 2021 – 23</span></h3>
+      <div class="mini-grid">
+        <div class="mini">
+          <h4>Matador</h4>
+          <p>Lawful interception platform for telcos and ISPs: provisioning, mediation and handover of collected data. Backend lead; ingestion handled billions of records a day.</p>
+          <p class="meta">Node.js · Go · Python · ClickHouse</p>
+        </div>
+        <div class="mini">
+          <h4>Quantum BI</h4>
+          <p>Usage and trend analytics that helped telecom operators design better packages.</p>
+          <p class="meta">Node.js · Go · ClickHouse</p>
+        </div>
+        <div class="mini">
+          <h4>Vortex</h4>
+          <p>Inter-carrier settlement and CDR reconciliation, with data pulled from several SFTP sources.</p>
+          <p class="meta">Node.js · ClickHouse</p>
+        </div>
+        <div class="mini">
+          <h4>Genesis</h4>
+          <p>Big data as a service for terabyte to petabyte storage, with near real-time ingestion.</p>
+          <p class="meta">ClickHouse · Go</p>
+        </div>
+      </div>
+
+      <h3 class="sub-head">Open source</h3>
+      <div class="mini-grid">
+        <div class="mini">
+          <h4><a href="https://github.com/zunnurainbadar/query-maker" target="_blank" rel="noopener">query-maker ↗</a></h4>
+          <p>Zero-dependency npm package that builds SQL queries from plain objects and arrays.</p>
+          <p class="meta">Open source · JavaScript</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="label">Career</p>
+        <h2>Experience</h2>
+      </div>
+      <ol class="timeline">
+        <li>
+          <div class="tl-date">Aug 2024 – Present</div>
+          <div class="tl-card">
+            <h3>Full Stack Engineer <span>@ Blended</span></h3>
+            <ul>
+              <li>Backend development, system design and architecture for a multi-tenant school platform.</li>
+              <li>Express and GraphQL APIs, Redis, tenant isolation and access scoping.</li>
+              <li>Use AI coding agents for implementation, review and debugging, and own the design decisions around them.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <div class="tl-date">Sep 2023 – Aug 2024</div>
+          <div class="tl-card">
+            <h3>Full Stack Developer <span>@ AIO</span></h3>
+            <ul>
+              <li>Developed and maintained applications in NestJS and Next.js.</li>
+              <li>Handled database schema design, queries and data work in PostgreSQL.</li>
+              <li>Designed and implemented multi-tenancy with data isolation between client organisations.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <div class="tl-date">Jul 2021 – Sep 2023</div>
+          <div class="tl-card">
+            <h3>Senior Software Engineer &amp; Team Lead <span>@ IotaScale / TechAvenue</span></h3>
+            <ul>
+              <li>Led the team and owned architecture and system design across several products.</li>
+              <li>Built Node.js REST APIs in TypeScript for SaaS products.</li>
+              <li>Wrote Go and Python services handling more than 2B rows a day; used Kafka for streams.</li>
+              <li>Evaluated databases to find the right fit for our workloads.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <div class="tl-date">Mar 2018 – Jul 2021</div>
+          <div class="tl-card">
+            <h3>Software Engineer <span>@ Micromerger</span></h3>
+            <ul>
+              <li>REST APIs with NestJS, Express and CodeIgniter.</li>
+              <li>Frontends in Angular and React; deployments on AWS.</li>
+              <li>Complex queries across PostgreSQL, MongoDB, Firebase and BigQuery; ingestion over Pub/Sub and MQTT.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <div class="tl-date">Jun 2017 – Mar 2018</div>
+          <div class="tl-card">
+            <h3>Full Stack Engineer <span>@ Hybridlogics</span></h3>
+            <ul>
+              <li>REST APIs with Express, Sails and LoopBack on MongoDB.</li>
+              <li>Data ingestion from Google Cloud Pub/Sub and MQTT.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="education" class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="label">Education</p>
+        <h2>Education</h2>
+      </div>
+      <div class="edu">
+        <div>
+          <h3>Bachelor of Software Engineering</h3>
+          <p class="muted">International Islamic University, Islamabad</p>
+        </div>
+        <span class="meta">2013 – 2017</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="label">Kind words</p>
+        <h2>What clients say</h2>
+      </div>
+      <div class="quotes">
+        <figure>
+          <blockquote>“Zunnurain is truly the best. Always helpful and prompt, he is great at fixing things when stuff changes, and gets it done quickly at a fair price.”</blockquote>
+          <figcaption><span class="avatar">S</span>Steve V.</figcaption>
+        </figure>
+        <figure>
+          <blockquote>“Worked well with Zunnurain and communication was great throughout the whole project. Would work with him again in future and I highly recommend him.”</blockquote>
+          <figcaption><span class="avatar">A</span>Artwell K.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="wrap contact">
+      <div>
+        <p class="label">Contact</p>
+        <h2>Let's talk</h2>
+        <p class="muted">Have a backend that needs designing, a system that needs to scale, or a role you think I'd fit? Send me a message or email me directly.</p>
+        <p class="contact-mail"><a href="mailto:zunnurainbadar@gmail.com">zunnurainbadar@gmail.com</a></p>
+        <p class="contact-links">
+          <a href="https://github.com/zunnurainbadar" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/zunnurainbadar/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://stackoverflow.com/users/7608629/zunnurain-badar" target="_blank" rel="noopener">Stack Overflow</a>
+          <a href="https://www.upwork.com/freelancers/~0183f8109692985d96" target="_blank" rel="noopener">Upwork</a>
+        </p>
+      </div>
+      <form id="contact-form" class="form">
+        <label>Name<input name="full_name" type="text" required></label>
+        <label>Email<input name="email" type="email" required></label>
+        <label>Message<textarea name="message" rows="6" required></textarea></label>
+        <div class="form-foot">
+          <button type="submit" class="btn">Send message</button>
+          <span id="form-status" role="status"></span>
+        </div>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <span>© 2026 Zunnurain Badar</span>
+    <span class="muted">Islamabad, Pakistan</span>
+  </div>
+</footer>
 
 <script src="assets/vendors/emailjs/emailjs.min.js"></script>
 <script src="assets/js/site.js"></script>
