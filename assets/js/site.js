@@ -74,7 +74,7 @@ const skills = {
   },
   "AI-assisted dev": {
     note: "Agents do the typing, and rules, tests and checks keep them honest.",
-    items: [["Claude Code", "claude", "terminal"], ["OpenCode", "opencode", "terminal"], ["Cursor", "cursor", "code"], ["MCP", null, "plug"], ["AGENTS.md", null, "book"], ["Agent skills", null, "puzzle"], ["OpenCodeReview", null, "review"], ["Evals", null, "gauge"]],
+    items: [["Claude Code", "claude", "terminal"], ["OpenCode", "opencode", "terminal"], ["Cursor", "cursor", "code"], ["MCP", null, "plug"], ["AGENTS.md", null, "book"], ["Agent skills", null, "puzzle"], ["Evals", null, "gauge"]],
   },
 };
 
