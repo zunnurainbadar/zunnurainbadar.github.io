@@ -29,6 +29,9 @@
                     <a class="link" href="#about">About</a>
                 </li>
                 <li class="item">
+                    <a class="link" href="#experience">Experience</a>
+                </li>
+                <li class="item">
                     <a class="link" href="#portfolio">Portfolio</a>
                 </li>
                 <li class="item">
@@ -77,19 +80,68 @@
                     <p class="section-subtitle">Who am I?</p>
                     <h2 class="section-title mb-3">About Me</h2>
                     <p>
-                        I'm a software engineer from Islamabad with 8+ years of experience, mostly on the backend.
-                        I've built data pipelines for telecom and network security companies that ingest over 2.5 billion rows a day,
-                        and I led a team of six on a restaurant platform that went on to process more than $300k a month.
+                        I'm a software engineer from Islamabad and I've been building software since 2017, mostly on the backend.
+                        Right now I'm a full stack engineer at Blended, where I spend most of my time on backend work and architecture
+                        for a multi-tenant learning platform used by schools.
                     </p>
                     <p>
-                        Day to day I work with Node.js, TypeScript, Go and ClickHouse, and I'm comfortable owning a product end to end,
-                        from the database schema to the deployment. These days I'm spending more time on Kubernetes, Kafka and system design.
+                        My usual stack is Node.js with NestJS or Express, on Postgres. I've built multi-tenant systems with proper data isolation,
+                        background jobs with BullMQ, Kafka streams and real-time features over WebSockets and SSE. Before that I led backend teams
+                        building telecom and DNS security products, with pipelines that ingested over 2.5 billion rows a day into ClickHouse.
+                    </p>
+                    <p>
+                        I use AI coding agents heavily in my day-to-day work, which leaves more of my own time for design and architecture.
                     </p>
                     <button class="download-btn btn-rounded btn btn-outline-primary mt-4"><a target="_blank" href="https://raw.githubusercontent.com/zunnurainbadar/resume/main/Zunnurain%20Badar%20Resume.pdf" download="Zunnurain-Badar-Resume.pdf">Download CV</a></button>
                 </div>
             </div><!-- end of about wrapper -->
         </div><!-- end of container -->
     </section> <!-- end of about section -->
+
+    <!-- experience section -->
+    <section class="section" id="experience">
+        <div class="container text-center">
+            <p class="section-subtitle">Where I've worked</p>
+            <h6 class="section-title mb-6">Experience</h6>
+            <div class="row text-left">
+                <div class="col-md-6">
+                    <div class="project-card">
+                        <h6 class="title">Blended</h6>
+                        <p class="meta">Full Stack Engineer &middot; Aug 2024 &ndash; Present</p>
+                        <p>Backend and architecture for a multi-tenant LMS used by schools. Express and GraphQL APIs, Redis, tenant isolation and access scoping, with AI agents handling a lot of the day-to-day implementation and review.</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="project-card">
+                        <h6 class="title">AIO</h6>
+                        <p class="meta">Full Stack Developer &middot; Sep 2023 &ndash; Aug 2024</p>
+                        <p>Built and maintained NestJS and Next.js applications. Designed the Postgres schemas and the multi-tenancy layer so each client's data stayed isolated.</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="project-card">
+                        <h6 class="title">IotaScale / TechAvenue</h6>
+                        <p class="meta">Senior Software Engineer, Team Lead &middot; Jul 2021 &ndash; Sep 2023</p>
+                        <p>Led the backend team and owned architecture for DNS security and telecom data products. Node APIs, Go and Python pipelines at 2B+ rows a day, Kafka and ClickHouse.</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="project-card">
+                        <h6 class="title">Micromerger</h6>
+                        <p class="meta">Software Engineer &middot; Mar 2018 &ndash; Jul 2021</p>
+                        <p>NestJS, Express and CodeIgniter APIs, Angular and React frontends, AWS deployments. Postgres, MongoDB and BigQuery, with data coming in over Pub/Sub and MQTT.</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="project-card">
+                        <h6 class="title">Hybridlogics</h6>
+                        <p class="meta">Full Stack Engineer &middot; Jun 2017 &ndash; Mar 2018</p>
+                        <p>REST APIs with Express, Sails and LoopBack on MongoDB.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section><!-- end of experience section -->
 
     <!-- service section -->
     <section class="section" id="service">
